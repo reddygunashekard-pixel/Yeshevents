@@ -1,0 +1,42 @@
+.hero {
+  min-height: 78vh;
+  background: radial-gradient(ellipse at 80% 40%, #ead9b5 0%, #faf6ed 60%);
+  gap: 5%;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+.hero h1 {
+  font-size: clamp(3rem, 6.3vw, 6.6rem);
+  line-height: 1.02;
+}
+.hero h1 em {
+  color: #9a742d;
+  font-weight: 400;
+}
+.hero-copy > p:not(.eyebrow) {
+  max-width: 540px;
+  font-size: 17px;
+}
+.hero-photo {
+  height: 570px;
+  border-radius: 48% 48% 8px 8px;
+  overflow: hidden;
+  border: 1px solid var(--gold);
+  padding: 8px;
+}
+.hero-photo > * {
+  border-radius: inherit;
+  height: 100%;
+}
+@media (max-width: 850px) {
+  .hero {
+    gap: 32px;
+    padding-top: 38px;
+  }
+  .hero-photo {
+    height: 390px;
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 10vw, 5rem);
+  }
+}

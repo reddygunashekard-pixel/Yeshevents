@@ -1,0 +1,10 @@
+.admin form {
+  max-width: 650px;
+  margin-bottom: 30px;
+}
+.admin .tile {
+  margin-bottom: 15px;
+}
+.admin h3 {
+  margin-top: 25px;
+}
